@@ -1,0 +1,251 @@
+
+/* Basic Page Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #7c4464, #de7d64);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.4s;
+}
+
+
+/* Main Container */
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* Theme Buttons */
+
+.theme-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.theme-buttons button {
+    background-color: #2d3441;
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/* Profile Card */
+
+.profile-card {
+    width: 300px;
+
+    background-color: #2d3441;
+    color: white;
+
+    border-radius: 25px;
+
+    text-align: center;
+    overflow: hidden;
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+
+    transition: 0.4s;
+}
+
+
+/* Profile Image */
+
+.profile-image {
+    padding-top: 30px;
+}
+
+.profile-image img {
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid #de7d64;
+}
+
+
+/* Dark and Light Images */
+
+.dark-image {
+    display: inline-block;
+}
+
+.light-image {
+    display: none;
+}
+
+
+/* Profile Information */
+
+.profile-info {
+    padding: 0 25px;
+}
+
+.profile-info h1 {
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.profile-info p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #aeb7c6;
+}
+
+.profile-info a {
+    color: #f29a88;
+}
+
+
+/* Contact Button */
+
+.contact-section {
+    padding: 10px 0 25px;
+}
+
+.contact-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: #3b4658;
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.contact-button img {
+    width: 16px;
+    height: 16px;
+}
+
+
+/* Social Media Section */
+
+.social-section {
+    background-color: #252c38;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-section a {
+    width: 40px;
+    height: 40px;
+
+    background-color: #3b4658;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-section img {
+    width: 18px;
+    height: 18px;
+
+    object-fit: contain;
+}
+
+
+/* Light Mode */
+
+body.light-mode {
+    background: linear-gradient(135deg, #fce4ec, #ffd180);
+}
+
+body.light-mode .profile-card {
+    background-color: #ffffff;
+    color: #2d3441;
+}
+
+body.light-mode .profile-info p {
+    color: #777777;
+}
+
+body.light-mode .profile-info a {
+    color: #c45d65;
+}
+
+
+/* Light Mode Profile Images */
+
+body.light-mode .dark-image {
+    display: none;
+}
+
+body.light-mode .light-image {
+    display: inline-block;
+}
+
+
+/* Light Mode Contact Button */
+
+body.light-mode .contact-button {
+    background-color: #eeeeee;
+    color: #2d3441;
+}
+
+
+/* Light Mode Social Section */
+
+body.light-mode .social-section {
+    background-color: #f1f1f1;
+}
+
+body.light-mode .social-section a {
+    background-color: #e2e2e2;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 400px) {
+
+    .profile-card {
+        width: 280px;
+    }
+
+    .theme-buttons button {
+        padding: 9px 16px;
+    }
+
+}
+.profile-info h1 {
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
